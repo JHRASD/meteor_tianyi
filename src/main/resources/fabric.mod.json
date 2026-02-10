@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "tianyi",
+  "version": "1.0.0",
+  "name": "天依插件",
+  "description": "华风夏韵，洛水天依!",
+  "authors": [
+    "tianyi_laopo", "华风夏韵，洛水天依!"
+  ],
+  "contact": {
+    "sources": "https://github.com/jhrasd/tianyi-addon(还没传捏)"
+  },
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.addon.AddonTemplate"
+    ]
+  },
+  "mixins": [
+    "addon-template.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "225,25,25"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["1.21.1"],
+    "meteor-client": "*"
+  }
+}
