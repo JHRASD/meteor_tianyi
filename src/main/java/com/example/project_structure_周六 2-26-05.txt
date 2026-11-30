@@ -1,0 +1,103 @@
+Folder PATH listing for volume 系统
+Volume serial number is 88F5-E5D8
+C:.
+|   project_structure_周六 2-26-05.txt
+|   生成项目树.bat
+|   
+\---addon
+    |   TianyiAddon.java
+    |   
+    +---commands
+    |       CommandExample.java
+    |       
+    +---events
+    |   |   Event.java
+    |   |   
+    |   \---impl
+    |           DoAttackEvent.java
+    |           FireworkShooterRotationEvent.java
+    |           InteractBlockEvent.java
+    |           InteractItemEvent.java
+    |           JumpEvent.java
+    |           KeyboardInputEvent.java
+    |           PacketEvent.java
+    |           RotationEvent.java
+    |           SendMovementPacketsEvent.java
+    |           TickEvent.java
+    |           TickMovementEvent.java
+    |           TravelEvent.java
+    |           UpdateRotateEvent.java
+    |           
+    +---hud
+    |       EnemyInfoHud.java
+    |       HudExample.java
+    |       
+    +---Manager
+    |       RotationManager.java
+    |       RotationSettings.java
+    |       
+    +---mixins
+    |   |   MixinClientConnection.java
+    |   |   MixinClientPlayerEntity.java
+    |   |   MixinClientPlayerInteractionManager.java
+    |   |   MixinFireworkRocketEntity.java
+    |   |   MixinKeyboardInput.java
+    |   |   MixinLivingEntity.java
+    |   |   MixinLivingEntityRenderer.java
+    |   |   MixinPlayerEntity.java
+    |   |   
+    |   \---Accessor
+    |           IClientPlayerEntity.java
+    |           IFireworkRocketEntityAccessor.java
+    |           IPlayerInteractEntityC2SPacket.java
+    |           
+    +---modules
+    |       AutoAnchor.java
+    |       AutoAntiSurround.java
+    |       AutoCevBreaker.java
+    |       AutoCrystal.java
+    |       AutoMend.java
+    |       AutoPotion.java
+    |       AutoWeb.java
+    |       Criticals.java
+    |       ElytraArmorSwap.java
+    |       ElytraQuickSwap.java
+    |       FakePlayer.java
+    |       Hover.java
+    |       KillAura.java
+    |       MaceSpoof.java
+    |       PacketMine.java
+    |       PearlClip.java
+    |       PistonCrystal.java
+    |       Render.java
+    |       RotationConfig.java
+    |       Surround.java
+    |       Velocity.java
+    |       
+    \---utils
+        +---combat
+        |       CombatUtil.java
+        |       
+        +---entity
+        |       CopyPlayerEntity.java
+        |       EntityUtil.java
+        |       PlayerEntityPredict.java
+        |       
+        +---math
+        |       DamageUtils.java
+        |       ExplosionUtil.java
+        |       MathUtil.java
+        |       PredictUtil.java
+        |       Timer.java
+        |       
+        +---player
+        |       EntityUtil.java
+        |       InventoryUtil.java
+        |       MovementUtil.java
+        |       SwingSide.java
+        |       
+        \---world
+                BlockPosX.java
+                BlockUtil.java
+                InteractUtil.java
+                
